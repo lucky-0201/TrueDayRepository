@@ -4,7 +4,7 @@
 
 using namespace std;
 
-Enemy::Enemy(const string &name):name(name),hp(100)
+Enemy::Enemy(const string &name,int hp):name(name),hp(100)
 {
 	
 
@@ -38,4 +38,11 @@ void Enemy::TakeDamage(int damage)
 int Enemy::GetHp()const
 {
 	return hp;
+}
+
+const string& Enemy::GetName() const
+{
+	//TODO: return ステートメントをここに挿入します
+	return name;
+
 }

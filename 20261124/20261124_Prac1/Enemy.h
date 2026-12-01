@@ -14,7 +14,7 @@ private:
 
 
 public:
-	Enemy(const string &name);
+	Enemy(const string &name,int hp);
 	~Enemy();
 
 	int GetHp()const;
@@ -24,7 +24,7 @@ public:
 	void TakeDamage(int damage);
 
 
-
+	const string& GetName() const;
 
 
 };
