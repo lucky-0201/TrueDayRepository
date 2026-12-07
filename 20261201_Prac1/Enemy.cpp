@@ -2,7 +2,7 @@
 
 using namespace std;
 
-Enemy::Enemy(string& name, int hp):name(name),hp(100)
+Enemy::Enemy(const string& name, int hp):name(name),hp(hp)
 {
 
 	cout << name << "‚ð¶¬‚µ‚Ü‚µ‚½\n";

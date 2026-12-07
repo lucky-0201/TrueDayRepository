@@ -17,7 +17,7 @@ private:
 
 
 public:
-	Enemy(string& name,int hp);
+	Enemy(const string& name,int hp);
 
 	~Enemy();
 
