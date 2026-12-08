@@ -1,17 +1,15 @@
 #pragma once
 
-#include<iostream>
 #include"Enemy.h"
 
+#include<iostream>
 #include<memory>
 #include<vector>
 
 class EnemyManager
 {
 private:
-
 	vector<std::shared_ptr<Enemy>> enemys;
-
 
 public:
 	EnemyManager();
@@ -27,10 +25,4 @@ public:
 	void EnemyDead();
 
 	bool isEnemyAllDead() const;
-
-
-
-
-
 };
-

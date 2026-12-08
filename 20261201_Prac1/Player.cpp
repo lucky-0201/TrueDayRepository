@@ -6,27 +6,23 @@ using namespace std;
 
 Player::Player()
 {
-	InputCheck();
+	
 
 }
 
-void Player::InputCheck()
+int Player::InputCheck()
 {
 
 	
-
 	int enemyChoice;
+
+	cout << "”Ô†‚ğ“ü—Í‚µ‚Ä‚­‚¾‚³‚¢\n";
 
 	cin >> enemyChoice;
 
 
-	//”šˆÈŠO‚ª“ü—Í‚³‚ê‚Ä‚¢‚È‚¢‚©
-	while (cin.fail())
-	{
-		cin.clear();
-		cin.ignore(numeric_limits<streamsize>::max(), '\n');
+	return enemyChoice;
 
-		cout << "”š‚ğ“ü—Í‚µ‚Ä‰º‚³‚¢\n";
-		continue;
-	}
+	
+	
 }

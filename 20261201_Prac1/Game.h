@@ -4,15 +4,10 @@
 
 class Game
 {
-private:
-	
+private:	
 	Player player;
 	EnemyManager enemyManager;
 
-
 public:
 	void Run();
-
-
 };
-

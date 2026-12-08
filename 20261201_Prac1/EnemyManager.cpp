@@ -30,8 +30,6 @@ void EnemyManager::ShowEnemys() const
 
 		number++;
 
-		
-
 	}
 
 }

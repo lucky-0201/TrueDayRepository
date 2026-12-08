@@ -11,7 +11,7 @@ public:
 	Player();
 	
 
-	void InputCheck();
+	int InputCheck();
 
 
 };
